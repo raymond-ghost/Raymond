@@ -1,0 +1,161 @@
+body {
+  margin: 0;
+  height: 100vh;
+  overflow: hidden;
+  font-family: sans-serif;
+  color: white;
+}
+
+/* 🌙 Background */
+.background {
+  position: fixed;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(270deg, #1a0033, #000022, #000000);
+  background-size: 600% 600%;
+  animation: bgMove 25s ease infinite;
+}
+
+@keyframes bgMove {
+  0% { background-position: 0% }
+  50% { background-position: 100% }
+  100% { background-position: 0% }
+}
+
+/* ENTRY */
+#entry {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+}
+
+.entry-title {
+  margin-bottom: 20px;
+}
+
+#enterBtn {
+  padding: 12px 25px;
+  border-radius: 30px;
+  border: none;
+  background: rgba(255,255,255,0.1);
+  color: white;
+  backdrop-filter: blur(10px);
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+#enterBtn:hover {
+  transform: scale(1.1);
+}
+
+/* INTRO TEXT */
+#introText {
+  position: absolute;
+  top: 50%;
+  width: 100%;
+  text-align: center;
+}
+
+.hidden {
+  display: none;
+}
+
+/* MAIN UI */
+#mainUI {
+  opacity: 0;
+  transition: opacity 1.5s ease;
+}
+
+/* 🧊 Card */
+.card {
+  position: absolute;
+  top: 45%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 320px;
+  padding: 25px;
+  border-radius: 20px;
+  backdrop-filter: blur(15px);
+  background: rgba(255,255,255,0.08);
+  border: 1px solid rgba(255,100,150,0.3);
+  box-shadow: 0 0 25px rgba(255,0,120,0.15);
+  text-align: center;
+  overflow: hidden;
+  animation: breathe 4s infinite ease-in-out;
+}
+
+@keyframes breathe {
+  0%,100% { transform: translate(-50%, -50%) scale(1); }
+  50% { transform: translate(-50%, -50%) scale(1.03); }
+}
+
+/* Shine */
+.shine {
+  position: absolute;
+  width: 200%;
+  height: 100%;
+  background: linear-gradient(120deg, transparent, rgba(255,255,255,0.2), transparent);
+  animation: shineMove 6s infinite;
+}
+
+@keyframes shineMove {
+  from { transform: translateX(-100%); }
+  to { transform: translateX(100%); }
+}
+
+/* Quote */
+#quote {
+  margin: 20px 0;
+  min-height: 60px;
+}
+
+/* Emojis */
+.emoji-bg span {
+  position: absolute;
+  font-size: 18px;
+  opacity: 0.4;
+  animation: floatUp linear infinite;
+}
+
+@keyframes floatUp {
+  0% { transform: translateY(120px); opacity: 0; }
+  30% { opacity: 0.5; }
+  100% { transform: translateY(-120px); opacity: 0; }
+}
+
+/* Buttons */
+.buttons {
+  position: absolute;
+  bottom: 30px;
+  width: 100%;
+  text-align: center;
+}
+
+.btn {
+  padding: 12px 20px;
+  margin: 8px;
+  border-radius: 30px;
+  border: none;
+  background: rgba(255,255,255,0.1);
+  color: white;
+  backdrop-filter: blur(10px);
+}
+
+.whatsapp {
+  animation: pulse 2.2s infinite;
+}
+
+@keyframes pulse {
+  0% { box-shadow: 0 0 8px rgba(0,255,100,0.2); }
+  50% { box-shadow: 0 0 20px rgba(0,255,100,0.6); }
+  100% { box-shadow: 0 0 8px rgba(0,255,100,0.2); }
+}
+
+/* HINTS STRONGER */
+.hint {
+  font-size: 14px;
+  opacity: 0.9;
+  margin-top: 5px;
+}
